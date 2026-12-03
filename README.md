@@ -27,16 +27,23 @@ This project implements a four-state Traffic Light Controller using a Finite Sta
 - `testbench.v` — Verification testbench
 - `DAY30_VERIFICATION_REPORT.md` — Final verification report
 
+
 ## Simulation Platform
-The RTL design and testbench were developed and simulated using EDA Playground.
-The simulation was run using Icarus Verilog with the Verilog-2005 standard.
+
+The RTL design and testbench were developed and simulated using EDA Playground with Icarus Verilog and the Verilog-2005 standard.
+
+### Compile
+
+```bash
+iverilog -g2005 -o out.vvp design.v testbench.v
 ```
 
-Run:
+### Run
 
 ```bash
 vvp out.vvp
 ```
+
 
 ## Verification Results
 
