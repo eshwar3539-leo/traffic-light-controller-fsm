@@ -6,3 +6,4 @@ This folder contains simulation waveforms and analysis graphs of the four-state 
 - State Transition Diagram
 - Traffic Light Timing Waveform
 - Simulation Output Waveform
+ 
