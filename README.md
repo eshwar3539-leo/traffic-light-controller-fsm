@@ -59,7 +59,7 @@ vvp out.vvp
 - Verilog HDL
 - EDA Playground — Online Verilog coding and simulation
 - Icarus Verilog — Simulation engine
-- GTKWave — Used for viewing and analysing simulation waveforms.
+- Waveform Analysis: Filepeek VCD Viewer (used to visualize and analyze simulation waveforms generated in VCD format).
 
 ## Project Status
 Day 30 verification completed successfully.
